@@ -1,3 +1,10 @@
+# [6.0.0-beta.3](https://github.com/GeorgeV220/VoidChestAPI/compare/v6.0.0-beta.2...v6.0.0-beta.3) (2026-12-15)
+
+
+### Features
+
+* add VoidItemRemovalEvent to notify when items are removed ([387272c](https://github.com/GeorgeV220/VoidChestAPI/commit/387272c63eadb68a898abbc2558d0a94dcfd0c7d))
+
 # [6.0.0-beta.2](https://github.com/GeorgeV220/VoidChestAPI/compare/v6.0.0-beta.1...v6.0.0-beta.2) (2026-11-22)
 
 
